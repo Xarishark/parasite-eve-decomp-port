@@ -10,7 +10,8 @@
   },
   "start": {
     "program": ["parasite-eve*", "parasite-eve", "parasite-eve-preview"],
-    "env": { "PE_DISC": "{input:game}", "PE_DISC2": "{input:disc2}" }
+    "env": { "PE_DISC": "{input:game}", "PE_DISC2": "{input:disc2}" },
+    "opens": "game"
   },
   "inputs": [
     {
@@ -40,5 +41,9 @@
   ],
   "actions": [
     { "id": "saves", "label": "Saves", "help": "Your memory card file.", "open": "saves" }
-  ]
+  ],
+  "system": {
+    "windows": { "version": "10", "minimum": { "os": "64-bit Windows 10 or later" } },
+    "linux": { "minimum": { "os": "64-bit Linux with glibc and libX11.so.6" } }
+  }
 }
